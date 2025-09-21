@@ -1,0 +1,598 @@
+21-Sep-2025 14:31:12.337 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.109
+21-Sep-2025 14:31:12.338 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 12:15:33 UTC
+21-Sep-2025 14:31:12.338 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.109.0
+21-Sep-2025 14:31:12.338 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+21-Sep-2025 14:31:12.338 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.6.1
+21-Sep-2025 14:31:12.338 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+21-Sep-2025 14:31:12.338 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
+21-Sep-2025 14:31:12.338 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           1.8.0_461-b11
+21-Sep-2025 14:31:12.338 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+21-Sep-2025 14:31:12.338 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:31:12.338 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:31:12.341 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/conf/logging.properties
+21-Sep-2025 14:31:12.341 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+21-Sep-2025 14:31:12.341 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+21-Sep-2025 14:31:12.341 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+21-Sep-2025 14:31:12.341 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+21-Sep-2025 14:31:12.341 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+21-Sep-2025 14:31:12.342 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+21-Sep-2025 14:31:12.342 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:31:12.342 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:31:12.342 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/temp
+21-Sep-2025 14:31:12.345 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/majjipradeepkumar/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+21-Sep-2025 14:31:12.464 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:31:12.474 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [192] milliseconds
+21-Sep-2025 14:31:12.484 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+21-Sep-2025 14:31:12.484 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.109]
+21-Sep-2025 14:31:12.486 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs]
+21-Sep-2025 14:31:12.564 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs] has finished in [78] ms
+21-Sep-2025 14:31:12.564 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager]
+21-Sep-2025 14:31:12.576 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager] has finished in [12] ms
+21-Sep-2025 14:31:12.579 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples]
+21-Sep-2025 14:31:12.660 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples] has finished in [81] ms
+21-Sep-2025 14:31:12.660 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT]
+21-Sep-2025 14:31:12.665 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT] has finished in [5] ms
+21-Sep-2025 14:31:12.665 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager]
+21-Sep-2025 14:31:12.671 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager] has finished in [6] ms
+21-Sep-2025 14:31:12.673 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:31:12.679 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [204] milliseconds
+21-Sep-2025 14:42:53.141 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war]
+21-Sep-2025 14:42:53.149 SEVERE [Catalina-utility-1] org.apache.catalina.startup.ContextConfig.beforeStart Exception fixing docBase for context [/petclinic]
+	java.util.zip.ZipException: error in opening zip file
+		at java.util.zip.ZipFile.open(Native Method)
+		at java.util.zip.ZipFile.<init>(ZipFile.java:231)
+		at java.util.zip.ZipFile.<init>(ZipFile.java:156)
+		at java.util.jar.JarFile.<init>(JarFile.java:168)
+		at java.util.jar.JarFile.<init>(JarFile.java:105)
+		at sun.net.www.protocol.jar.URLJarFile.<init>(URLJarFile.java:93)
+		at sun.net.www.protocol.jar.URLJarFile.getJarFile(URLJarFile.java:69)
+		at sun.net.www.protocol.jar.JarFileFactory.get(JarFileFactory.java:177)
+		at sun.net.www.protocol.jar.JarURLConnection.connect(JarURLConnection.java:128)
+		at sun.net.www.protocol.jar.JarURLConnection.getJarFile(JarURLConnection.java:89)
+		at org.apache.catalina.startup.ExpandWar.expand(ExpandWar.java:123)
+		at org.apache.catalina.startup.ContextConfig.fixDocBase(ContextConfig.java:813)
+		at org.apache.catalina.startup.ContextConfig.beforeStart(ContextConfig.java:949)
+		at org.apache.catalina.startup.ContextConfig.lifecycleEvent(ContextConfig.java:292)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:389)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:163)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:604)
+		at org.apache.catalina.startup.HostConfig.deployWAR(HostConfig.java:1013)
+		at org.apache.catalina.startup.HostConfig$DeployWar.run(HostConfig.java:1861)
+		at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+		at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:82)
+		at java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:112)
+		at org.apache.catalina.startup.HostConfig.deployWARs(HostConfig.java:817)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:468)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1628)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:308)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.core.ContainerBase.backgroundProcess(ContainerBase.java:973)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1176)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.run(ContainerBase.java:1154)
+		at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+		at java.util.concurrent.FutureTask.runAndReset(FutureTask.java:308)
+		at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$301(ScheduledThreadPoolExecutor.java:180)
+		at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:294)
+		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.lang.Thread.run(Thread.java:750)
+21-Sep-2025 14:42:53.152 SEVERE [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Error deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:604)
+		at org.apache.catalina.startup.HostConfig.deployWAR(HostConfig.java:1013)
+		at org.apache.catalina.startup.HostConfig$DeployWar.run(HostConfig.java:1861)
+		at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+		at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:82)
+		at java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:112)
+		at org.apache.catalina.startup.HostConfig.deployWARs(HostConfig.java:817)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:468)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1628)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:308)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.core.ContainerBase.backgroundProcess(ContainerBase.java:973)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1176)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.run(ContainerBase.java:1154)
+		at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+		at java.util.concurrent.FutureTask.runAndReset(FutureTask.java:308)
+		at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$301(ScheduledThreadPoolExecutor.java:180)
+		at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:294)
+		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.lang.Thread.run(Thread.java:750)
+	Caused by: org.apache.catalina.LifecycleException: Failed to initialize component [org.apache.catalina.webresources.WarResourceSet@6d5a679a]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:404)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:125)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:155)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:723)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4172)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4294)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 25 more
+	Caused by: java.lang.IllegalArgumentException: java.util.zip.ZipException: error in opening zip file
+		at org.apache.catalina.webresources.AbstractSingleArchiveResourceSet.initInternal(AbstractSingleArchiveResourceSet.java:141)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		... 32 more
+	Caused by: java.util.zip.ZipException: error in opening zip file
+		at java.util.zip.ZipFile.open(Native Method)
+		at java.util.zip.ZipFile.<init>(ZipFile.java:231)
+		at java.util.zip.ZipFile.<init>(ZipFile.java:156)
+		at java.util.jar.JarFile.<init>(JarFile.java:168)
+		at java.util.jar.JarFile.<init>(JarFile.java:132)
+		at org.apache.tomcat.util.compat.JreCompat.jarFileNewInstance(JreCompat.java:316)
+		at org.apache.tomcat.util.compat.JreCompat.jarFileNewInstance(JreCompat.java:302)
+		at org.apache.catalina.webresources.AbstractSingleArchiveResourceSet.initInternal(AbstractSingleArchiveResourceSet.java:138)
+		... 33 more
+21-Sep-2025 14:42:53.153 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war] has finished in [12] ms
+21-Sep-2025 14:43:03.160 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/petclinic]
+21-Sep-2025 14:43:03.164 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war]
+21-Sep-2025 14:43:03.623 INFO [Catalina-utility-2] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 14:43:03.899 SEVERE [Catalina-utility-2] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+21-Sep-2025 14:43:03.900 SEVERE [Catalina-utility-2] org.apache.catalina.core.StandardContext.startInternal Context [/petclinic] startup failed due to previous errors
+21-Sep-2025 14:43:03.905 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war] has finished in [741] ms
+21-Sep-2025 14:43:40.648 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+21-Sep-2025 14:43:40.648 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:43:40.649 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+21-Sep-2025 14:43:40.653 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:43:40.655 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:43:47.062 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.109
+21-Sep-2025 14:43:47.063 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 12:15:33 UTC
+21-Sep-2025 14:43:47.063 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.109.0
+21-Sep-2025 14:43:47.063 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+21-Sep-2025 14:43:47.063 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.6.1
+21-Sep-2025 14:43:47.063 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+21-Sep-2025 14:43:47.063 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
+21-Sep-2025 14:43:47.064 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           1.8.0_461-b11
+21-Sep-2025 14:43:47.064 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+21-Sep-2025 14:43:47.064 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:43:47.064 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:43:47.064 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/conf/logging.properties
+21-Sep-2025 14:43:47.065 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+21-Sep-2025 14:43:47.065 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+21-Sep-2025 14:43:47.065 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+21-Sep-2025 14:43:47.065 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+21-Sep-2025 14:43:47.065 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+21-Sep-2025 14:43:47.065 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+21-Sep-2025 14:43:47.065 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:43:47.065 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:43:47.065 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/temp
+21-Sep-2025 14:43:47.068 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/majjipradeepkumar/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+21-Sep-2025 14:43:47.186 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:43:47.196 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [181] milliseconds
+21-Sep-2025 14:43:47.206 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+21-Sep-2025 14:43:47.206 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.109]
+21-Sep-2025 14:43:47.211 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war]
+21-Sep-2025 14:43:47.753 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 14:43:48.018 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+21-Sep-2025 14:43:48.020 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal Context [/petclinic] startup failed due to previous errors
+21-Sep-2025 14:43:48.024 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war] has finished in [813] ms
+21-Sep-2025 14:43:48.024 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs]
+21-Sep-2025 14:43:48.033 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs] has finished in [9] ms
+21-Sep-2025 14:43:48.033 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager]
+21-Sep-2025 14:43:48.043 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager] has finished in [10] ms
+21-Sep-2025 14:43:48.043 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples]
+21-Sep-2025 14:43:48.102 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples] has finished in [59] ms
+21-Sep-2025 14:43:48.102 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT]
+21-Sep-2025 14:43:48.107 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT] has finished in [5] ms
+21-Sep-2025 14:43:48.107 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager]
+21-Sep-2025 14:43:48.113 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager] has finished in [5] ms
+21-Sep-2025 14:43:48.114 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:43:48.117 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [920] milliseconds
+21-Sep-2025 14:44:47.553 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+21-Sep-2025 14:44:47.554 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:44:47.555 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+21-Sep-2025 14:44:47.559 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:44:47.561 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:45:53.437 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.109
+21-Sep-2025 14:45:53.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 12:15:33 UTC
+21-Sep-2025 14:45:53.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.109.0
+21-Sep-2025 14:45:53.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+21-Sep-2025 14:45:53.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.6.1
+21-Sep-2025 14:45:53.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+21-Sep-2025 14:45:53.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
+21-Sep-2025 14:45:53.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           1.8.0_461-b11
+21-Sep-2025 14:45:53.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+21-Sep-2025 14:45:53.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:45:53.439 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:45:53.439 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/conf/logging.properties
+21-Sep-2025 14:45:53.439 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+21-Sep-2025 14:45:53.440 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+21-Sep-2025 14:45:53.440 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+21-Sep-2025 14:45:53.440 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+21-Sep-2025 14:45:53.440 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+21-Sep-2025 14:45:53.440 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+21-Sep-2025 14:45:53.440 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:45:53.440 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:45:53.440 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/temp
+21-Sep-2025 14:45:53.443 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/majjipradeepkumar/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+21-Sep-2025 14:45:53.560 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:45:53.571 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [181] milliseconds
+21-Sep-2025 14:45:53.580 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+21-Sep-2025 14:45:53.580 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.109]
+21-Sep-2025 14:45:53.585 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war]
+21-Sep-2025 14:45:54.068 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 14:45:54.326 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+21-Sep-2025 14:45:54.329 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal Context [/petclinic] startup failed due to previous errors
+21-Sep-2025 14:45:54.333 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war] has finished in [748] ms
+21-Sep-2025 14:45:54.333 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs]
+21-Sep-2025 14:45:54.342 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs] has finished in [9] ms
+21-Sep-2025 14:45:54.342 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager]
+21-Sep-2025 14:45:54.349 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager] has finished in [7] ms
+21-Sep-2025 14:45:54.349 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples]
+21-Sep-2025 14:45:54.403 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples] has finished in [54] ms
+21-Sep-2025 14:45:54.403 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT]
+21-Sep-2025 14:45:54.408 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT] has finished in [5] ms
+21-Sep-2025 14:45:54.408 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager]
+21-Sep-2025 14:45:54.414 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager] has finished in [6] ms
+21-Sep-2025 14:45:54.415 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:45:54.418 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [847] milliseconds
+21-Sep-2025 14:49:26.418 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+21-Sep-2025 14:49:26.420 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:49:26.424 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+21-Sep-2025 14:49:26.438 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:49:26.451 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:49:32.088 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.109
+21-Sep-2025 14:49:32.089 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 12:15:33 UTC
+21-Sep-2025 14:49:32.089 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.109.0
+21-Sep-2025 14:49:32.089 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+21-Sep-2025 14:49:32.089 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.6.1
+21-Sep-2025 14:49:32.089 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+21-Sep-2025 14:49:32.089 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
+21-Sep-2025 14:49:32.089 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           1.8.0_461-b11
+21-Sep-2025 14:49:32.089 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+21-Sep-2025 14:49:32.089 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:49:32.089 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:49:32.090 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/conf/logging.properties
+21-Sep-2025 14:49:32.091 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+21-Sep-2025 14:49:32.091 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+21-Sep-2025 14:49:32.091 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+21-Sep-2025 14:49:32.091 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+21-Sep-2025 14:49:32.091 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+21-Sep-2025 14:49:32.091 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+21-Sep-2025 14:49:32.091 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:49:32.091 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:49:32.091 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/temp
+21-Sep-2025 14:49:32.094 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/majjipradeepkumar/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+21-Sep-2025 14:49:32.221 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:49:32.232 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [198] milliseconds
+21-Sep-2025 14:49:32.241 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+21-Sep-2025 14:49:32.241 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.109]
+21-Sep-2025 14:49:32.246 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war]
+21-Sep-2025 14:49:32.831 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 14:49:33.109 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+21-Sep-2025 14:49:33.112 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal Context [/petclinic] startup failed due to previous errors
+21-Sep-2025 14:49:33.116 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war] has finished in [870] ms
+21-Sep-2025 14:49:33.116 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs]
+21-Sep-2025 14:49:33.126 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs] has finished in [10] ms
+21-Sep-2025 14:49:33.126 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager]
+21-Sep-2025 14:49:33.134 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager] has finished in [8] ms
+21-Sep-2025 14:49:33.134 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples]
+21-Sep-2025 14:49:33.189 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples] has finished in [55] ms
+21-Sep-2025 14:49:33.189 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT]
+21-Sep-2025 14:49:33.193 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT] has finished in [4] ms
+21-Sep-2025 14:49:33.193 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager]
+21-Sep-2025 14:49:33.198 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager] has finished in [5] ms
+21-Sep-2025 14:49:33.199 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:49:33.203 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [971] milliseconds
+21-Sep-2025 14:52:09.649 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+21-Sep-2025 14:52:09.649 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:52:09.651 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+21-Sep-2025 14:52:09.656 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:52:09.658 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:52:13.672 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.109
+21-Sep-2025 14:52:13.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 12:15:33 UTC
+21-Sep-2025 14:52:13.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.109.0
+21-Sep-2025 14:52:13.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+21-Sep-2025 14:52:13.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.6.1
+21-Sep-2025 14:52:13.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+21-Sep-2025 14:52:13.674 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
+21-Sep-2025 14:52:13.674 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           1.8.0_461-b11
+21-Sep-2025 14:52:13.674 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+21-Sep-2025 14:52:13.674 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:52:13.674 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:52:13.675 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/conf/logging.properties
+21-Sep-2025 14:52:13.675 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+21-Sep-2025 14:52:13.675 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+21-Sep-2025 14:52:13.675 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+21-Sep-2025 14:52:13.675 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+21-Sep-2025 14:52:13.675 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+21-Sep-2025 14:52:13.675 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+21-Sep-2025 14:52:13.675 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:52:13.675 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:52:13.675 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/temp
+21-Sep-2025 14:52:13.678 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/majjipradeepkumar/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+21-Sep-2025 14:52:13.795 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:52:13.806 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [180] milliseconds
+21-Sep-2025 14:52:13.816 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+21-Sep-2025 14:52:13.816 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.109]
+21-Sep-2025 14:52:13.821 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war]
+21-Sep-2025 14:52:14.381 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 14:52:14.667 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+21-Sep-2025 14:52:14.670 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal Context [/petclinic] startup failed due to previous errors
+21-Sep-2025 14:52:14.676 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war] has finished in [855] ms
+21-Sep-2025 14:52:14.677 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs]
+21-Sep-2025 14:52:14.687 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs] has finished in [10] ms
+21-Sep-2025 14:52:14.687 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager]
+21-Sep-2025 14:52:14.697 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager] has finished in [10] ms
+21-Sep-2025 14:52:14.697 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples]
+21-Sep-2025 14:52:14.756 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples] has finished in [59] ms
+21-Sep-2025 14:52:14.756 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT]
+21-Sep-2025 14:52:14.760 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT] has finished in [4] ms
+21-Sep-2025 14:52:14.760 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager]
+21-Sep-2025 14:52:14.766 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager] has finished in [6] ms
+21-Sep-2025 14:52:14.767 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:52:14.771 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [964] milliseconds
+21-Sep-2025 14:53:22.916 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.109
+21-Sep-2025 14:53:22.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 12:15:33 UTC
+21-Sep-2025 14:53:22.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.109.0
+21-Sep-2025 14:53:22.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+21-Sep-2025 14:53:22.918 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.6.1
+21-Sep-2025 14:53:22.918 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+21-Sep-2025 14:53:22.918 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
+21-Sep-2025 14:53:22.918 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           1.8.0_461-b11
+21-Sep-2025 14:53:22.918 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+21-Sep-2025 14:53:22.918 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:53:22.918 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:53:22.918 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/conf/logging.properties
+21-Sep-2025 14:53:22.918 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+21-Sep-2025 14:53:22.918 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+21-Sep-2025 14:53:22.918 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+21-Sep-2025 14:53:22.919 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+21-Sep-2025 14:53:22.919 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+21-Sep-2025 14:53:22.919 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+21-Sep-2025 14:53:22.919 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:53:22.919 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:53:22.919 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/temp
+21-Sep-2025 14:53:22.922 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/majjipradeepkumar/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+21-Sep-2025 14:53:23.043 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:53:23.051 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Failed to initialize component [Connector["http-nio-8080"]]
+	org.apache.catalina.LifecycleException: Protocol handler initialization failed
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1072)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:522)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:986)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:690)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:713)
+		at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+		at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.lang.reflect.Method.invoke(Method.java:498)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:302)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:475)
+	Caused by: java.net.BindException: Address already in use
+		at sun.nio.ch.Net.bind0(Native Method)
+		at sun.nio.ch.Net.bind(Net.java:440)
+		at sun.nio.ch.Net.bind(Net.java:430)
+		at sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:225)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:298)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:253)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1467)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1480)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:663)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:80)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1070)
+		... 13 more
+21-Sep-2025 14:53:23.051 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [184] milliseconds
+21-Sep-2025 14:53:23.060 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+21-Sep-2025 14:53:23.060 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.109]
+21-Sep-2025 14:53:23.065 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war]
+21-Sep-2025 14:53:23.562 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 14:53:23.834 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+21-Sep-2025 14:53:23.837 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal Context [/petclinic] startup failed due to previous errors
+21-Sep-2025 14:53:23.841 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war] has finished in [776] ms
+21-Sep-2025 14:53:23.842 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs]
+21-Sep-2025 14:53:23.852 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs] has finished in [10] ms
+21-Sep-2025 14:53:23.852 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager]
+21-Sep-2025 14:53:23.861 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager] has finished in [9] ms
+21-Sep-2025 14:53:23.861 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples]
+21-Sep-2025 14:53:23.912 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples] has finished in [51] ms
+21-Sep-2025 14:53:23.912 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT]
+21-Sep-2025 14:53:23.918 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT] has finished in [6] ms
+21-Sep-2025 14:53:23.918 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager]
+21-Sep-2025 14:53:23.923 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager] has finished in [5] ms
+21-Sep-2025 14:53:23.924 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [873] milliseconds
+21-Sep-2025 14:53:23.925 SEVERE [main] org.apache.catalina.core.StandardServer.await Failed to create server shutdown socket on address [localhost] and port [8005] (base port [8005] and offset [0])
+	java.net.BindException: Address already in use (Bind failed)
+		at java.net.PlainSocketImpl.socketBind(Native Method)
+		at java.net.AbstractPlainSocketImpl.bind(AbstractPlainSocketImpl.java:513)
+		at java.net.ServerSocket.bind(ServerSocket.java:375)
+		at java.net.ServerSocket.<init>(ServerSocket.java:237)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:537)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:829)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:777)
+		at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+		at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.lang.reflect.Method.invoke(Method.java:498)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:476)
+21-Sep-2025 14:53:23.925 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:53:23.925 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+21-Sep-2025 14:53:23.929 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:53:23.930 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:53:31.765 WARNING [http-nio-8080-exec-5] org.apache.catalina.realm.LockOutRealm.filterLockedAccounts An attempt was made to authenticate the locked user [admin]
+21-Sep-2025 14:53:45.695 WARNING [http-nio-8080-exec-7] org.apache.catalina.realm.LockOutRealm.filterLockedAccounts An attempt was made to authenticate the locked user [admin]
+21-Sep-2025 14:54:04.837 INFO [Catalina-utility-2] org.apache.catalina.users.MemoryUserDatabase.backgroundProcess Reloading memory user database [UserDatabase] from updated source [file:/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/conf/tomcat-users.xml]
+21-Sep-2025 14:54:47.199 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+21-Sep-2025 14:54:47.199 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:54:47.201 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+21-Sep-2025 14:54:47.206 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:54:47.209 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:54:53.338 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.109
+21-Sep-2025 14:54:53.339 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 12:15:33 UTC
+21-Sep-2025 14:54:53.339 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.109.0
+21-Sep-2025 14:54:53.339 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+21-Sep-2025 14:54:53.339 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.6.1
+21-Sep-2025 14:54:53.339 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+21-Sep-2025 14:54:53.339 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
+21-Sep-2025 14:54:53.339 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           1.8.0_461-b11
+21-Sep-2025 14:54:53.339 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+21-Sep-2025 14:54:53.339 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:54:53.339 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:54:53.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/conf/logging.properties
+21-Sep-2025 14:54:53.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+21-Sep-2025 14:54:53.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+21-Sep-2025 14:54:53.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+21-Sep-2025 14:54:53.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+21-Sep-2025 14:54:53.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+21-Sep-2025 14:54:53.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+21-Sep-2025 14:54:53.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:54:53.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 14:54:53.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/temp
+21-Sep-2025 14:54:53.344 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/majjipradeepkumar/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+21-Sep-2025 14:54:53.464 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:54:53.476 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [187] milliseconds
+21-Sep-2025 14:54:53.485 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+21-Sep-2025 14:54:53.485 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.109]
+21-Sep-2025 14:54:53.490 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war]
+21-Sep-2025 14:54:53.986 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 14:54:54.258 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+21-Sep-2025 14:54:54.262 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal Context [/petclinic] startup failed due to previous errors
+21-Sep-2025 14:54:54.266 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war] has finished in [776] ms
+21-Sep-2025 14:54:54.266 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs]
+21-Sep-2025 14:54:54.275 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs] has finished in [9] ms
+21-Sep-2025 14:54:54.275 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager]
+21-Sep-2025 14:54:54.284 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager] has finished in [9] ms
+21-Sep-2025 14:54:54.284 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples]
+21-Sep-2025 14:54:54.332 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples] has finished in [48] ms
+21-Sep-2025 14:54:54.332 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT]
+21-Sep-2025 14:54:54.337 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT] has finished in [5] ms
+21-Sep-2025 14:54:54.338 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager]
+21-Sep-2025 14:54:54.343 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager] has finished in [4] ms
+21-Sep-2025 14:54:54.344 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 14:54:54.347 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [871] milliseconds
+21-Sep-2025 15:18:06.793 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+21-Sep-2025 15:18:06.795 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 15:18:06.800 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+21-Sep-2025 15:18:06.822 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 15:18:06.825 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 15:18:10.413 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.109
+21-Sep-2025 15:18:10.414 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 1 2025 12:15:33 UTC
+21-Sep-2025 15:18:10.414 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.109.0
+21-Sep-2025 15:18:10.414 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+21-Sep-2025 15:18:10.414 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.6.1
+21-Sep-2025 15:18:10.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+21-Sep-2025 15:18:10.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
+21-Sep-2025 15:18:10.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           1.8.0_461-b11
+21-Sep-2025 15:18:10.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+21-Sep-2025 15:18:10.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 15:18:10.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 15:18:10.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/conf/logging.properties
+21-Sep-2025 15:18:10.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+21-Sep-2025 15:18:10.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+21-Sep-2025 15:18:10.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+21-Sep-2025 15:18:10.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+21-Sep-2025 15:18:10.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+21-Sep-2025 15:18:10.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+21-Sep-2025 15:18:10.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 15:18:10.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109
+21-Sep-2025 15:18:10.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/temp
+21-Sep-2025 15:18:10.419 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/majjipradeepkumar/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+21-Sep-2025 15:18:10.539 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 15:18:10.549 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [188] milliseconds
+21-Sep-2025 15:18:10.559 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+21-Sep-2025 15:18:10.559 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.109]
+21-Sep-2025 15:18:10.565 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war]
+21-Sep-2025 15:18:11.142 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 15:18:11.415 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+21-Sep-2025 15:18:11.418 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal Context [/petclinic] startup failed due to previous errors
+21-Sep-2025 15:18:11.423 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/petclinic.war] has finished in [859] ms
+21-Sep-2025 15:18:11.423 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs]
+21-Sep-2025 15:18:11.433 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/docs] has finished in [10] ms
+21-Sep-2025 15:18:11.433 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager]
+21-Sep-2025 15:18:11.449 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/manager] has finished in [16] ms
+21-Sep-2025 15:18:11.449 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples]
+21-Sep-2025 15:18:11.511 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/examples] has finished in [61] ms
+21-Sep-2025 15:18:11.511 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT]
+21-Sep-2025 15:18:11.515 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ROOT] has finished in [4] ms
+21-Sep-2025 15:18:11.515 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager]
+21-Sep-2025 15:18:11.522 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/host-manager] has finished in [7] ms
+21-Sep-2025 15:18:11.523 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+21-Sep-2025 15:18:11.527 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [977] milliseconds
+21-Sep-2025 15:41:42.369 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/blog-cms.war]
+21-Sep-2025 15:41:42.410 SEVERE [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Error deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/blog-cms.war]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:602)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:571)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:604)
+		at org.apache.catalina.startup.HostConfig.deployWAR(HostConfig.java:1013)
+		at org.apache.catalina.startup.HostConfig$DeployWar.run(HostConfig.java:1861)
+		at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+		at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:82)
+		at java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:112)
+		at org.apache.catalina.startup.HostConfig.deployWARs(HostConfig.java:817)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:468)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1628)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:308)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.core.ContainerBase.backgroundProcess(ContainerBase.java:973)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1176)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.run(ContainerBase.java:1154)
+		at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+		at java.util.concurrent.FutureTask.runAndReset(FutureTask.java:308)
+		at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$301(ScheduledThreadPoolExecutor.java:180)
+		at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:294)
+		at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+		at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.lang.Thread.run(Thread.java:750)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/blog-cms]]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:404)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:179)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:599)
+		... 25 more
+	Caused by: java.lang.IllegalArgumentException: The servlets named [CommentServlet] and [com.blog.servlet.CommentServlet] are both mapped to the url-pattern [/comments/*] which is not permitted
+		at org.apache.tomcat.util.descriptor.web.WebXml.addServletMappingDecoded(WebXml.java:415)
+		at org.apache.tomcat.util.descriptor.web.WebXml.addServletMapping(WebXml.java:406)
+		at org.apache.catalina.startup.ContextConfig.processAnnotationWebServlet(ContextConfig.java:2556)
+		at org.apache.catalina.startup.ContextConfig.processClass(ContextConfig.java:2262)
+		at org.apache.catalina.startup.ContextConfig.processAnnotationsStream(ContextConfig.java:2251)
+		at org.apache.catalina.startup.ContextConfig.processAnnotationsWebResource(ContextConfig.java:2162)
+		at org.apache.catalina.startup.ContextConfig.processAnnotationsWebResource(ContextConfig.java:2157)
+		at org.apache.catalina.startup.ContextConfig.processAnnotationsWebResource(ContextConfig.java:2157)
+		at org.apache.catalina.startup.ContextConfig.processAnnotationsWebResource(ContextConfig.java:2157)
+		at org.apache.catalina.startup.ContextConfig.processClasses(ContextConfig.java:1362)
+		at org.apache.catalina.startup.ContextConfig.webConfig(ContextConfig.java:1272)
+		at org.apache.catalina.startup.ContextConfig.configureStart(ContextConfig.java:973)
+		at org.apache.catalina.startup.ContextConfig.lifecycleEvent(ContextConfig.java:290)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4407)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		... 26 more
+21-Sep-2025 15:41:42.411 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/blog-cms.war] has finished in [43] ms
+21-Sep-2025 15:41:42.411 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/rest-api.war]
+21-Sep-2025 15:41:42.448 INFO [Catalina-utility-2] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 15:41:42.450 SEVERE [Catalina-utility-2] org.apache.catalina.core.StandardContext.startInternal One or more Filters failed to start. Full details will be found in the appropriate container log file
+21-Sep-2025 15:41:42.450 SEVERE [Catalina-utility-2] org.apache.catalina.core.StandardContext.startInternal Context [/rest-api] startup failed due to previous errors
+21-Sep-2025 15:41:42.451 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/rest-api.war] has finished in [40] ms
+21-Sep-2025 15:41:42.451 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ecommerce.war]
+21-Sep-2025 15:41:42.483 INFO [Catalina-utility-2] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 15:41:42.484 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/ecommerce.war] has finished in [33] ms
+21-Sep-2025 15:44:42.595 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/rest-api]
+21-Sep-2025 15:44:42.601 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/rest-api.war]
+21-Sep-2025 15:44:42.658 INFO [Catalina-utility-1] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 15:44:42.663 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/rest-api.war] has finished in [62] ms
+21-Sep-2025 15:52:43.511 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/blog-cms]
+21-Sep-2025 15:52:43.520 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/blog-cms.war]
+21-Sep-2025 15:52:43.587 INFO [Catalina-utility-1] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 15:52:43.589 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/blog-cms.war] has finished in [69] ms
+21-Sep-2025 15:56:53.750 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/rest-api]
+21-Sep-2025 15:56:53.765 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/rest-api.war]
+21-Sep-2025 15:56:53.816 INFO [Catalina-utility-2] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+21-Sep-2025 15:56:53.819 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/majjipradeepkumar/Downloads/apache-tomcat-9.0.109/webapps/rest-api.war] has finished in [54] ms
